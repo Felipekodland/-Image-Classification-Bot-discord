@@ -1,0 +1,6 @@
+0 Border collie
+1 Golden retriever
+2 Buldogue francês
+3 salsicha
+4 pastor alemão
+5 Rottweiler
